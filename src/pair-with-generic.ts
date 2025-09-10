@@ -9,3 +9,9 @@ let b :numberAndBooleanPair = [32, true]
 
 console.log(a)
 console.log(b)
+
+
+type customArray<T> = [T, T, T];
+
+let arrOne : customArray<number> = [390,39,23];
+console.log(arrOne);
