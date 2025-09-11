@@ -14,4 +14,4 @@ class Human{
 }
 
 let workerOne :Human = new Human('john', 32);
-workerOne.work();   
+workerOne.work();
